@@ -24,3 +24,6 @@ group :other_plugins do
     gem 'feedjira'
     gem 'httparty'
 end
+# minitest 6 depends on prism, whose prebuilt gems need Ruby >= 3.3,
+# which in turn conflicts with google-protobuf 3.23 (Ruby < 3.3).
+gem 'minitest', '< 6'
